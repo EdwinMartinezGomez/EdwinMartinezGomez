@@ -26,5 +26,3 @@ Scrum Fundamentals (SFC) · Six Sigma Yellow Belt · Scrum with AI
 ## 📫 Contacto
 [LinkedIn](https://www.linkedin.com/in/edwin-martinez04) · edwin991529@gmail.com
 
-<img src="https://github-readme-stats.vercel.app/api?username=EdwinMartinezGomez&show_icons=true&hide_border=true" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdwinMartinezGomez&layout=compact&hide_border=true" height="150"/>
